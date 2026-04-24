@@ -69,7 +69,7 @@ rag-grounding-eval/
 ├── WRITEUP.md               # blog-ready results writeup (post-Milestone 7)
 ├── pyproject.toml
 ├── .env.example
-├── LICENSE                  # Apache-2.0 (code)
+├── LICENSE                  # MIT (code)
 ├── src/
 │   ├── corpus/              # PDF download, chunking, sources.yaml
 │   ├── retrieval/           # bge-m3 embedder, ChromaDB wrapper, retriever
@@ -89,7 +89,7 @@ rag-grounding-eval/
 
 ## Licensing
 
-- **Code**: Apache License 2.0 — see [LICENSE](LICENSE).
+- **Code**: MIT License — see [LICENSE](LICENSE).
 - **Dataset + writeup** (`data/questions/`, `WRITEUP.md`): CC-BY-4.0. Headers
   in those files. If you build on the question set, cite this repo.
 
