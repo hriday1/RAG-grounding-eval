@@ -1,0 +1,50 @@
+# Source PDFs for the rag-grounding-eval corpus.
+#
+# Each entry: company, fiscal_year, url, sha256 (filled after first download),
+# accessed_on (ISO date). URLs will be populated in Milestone 2 from the
+# official investor-relations pages of each listed company.
+#
+# Ten companies × two fiscal years (FY23, FY24) = 20 documents.
+
+version: 1
+companies:
+  - name: Reliance
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: HDFC Bank
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Bharti Airtel
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Adani Ports
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: ITC
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Tata Motors
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Ola Electric
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Zomato
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Nykaa
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+  - name: Paytm
+    reports:
+      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }

@@ -1,0 +1,75 @@
+# ---- Environment / secrets ----
+.env
+.env.*
+**/.env
+**/.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+credentials.json
+service_account*.json
+
+# ---- IDE / editor local ----
+.vscode/
+.idea/
+*.swp
+*.swo
+.python-version
+
+# ---- Budget ledger (local spend state, not a published artifact) ----
+data/results/.budget_ledger.json
+.budget_ledger.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ---- OS / editor ----
+.DS_Store
+.ipynb_checkpoints/
+
+# ---- Tooling caches ----
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+
+# ---- Data artifacts (regeneratable) ----
+data/corpus/*.pdf
+data/corpus/cached/
+data/corpus/raw/
+data/vectorstore/
+chroma_db/
+*.chroma
+*.sqlite
+*.sqlite3
+
+# ---- Model weights ----
+*.gguf
+*.safetensors
+
+# ---- Logs ----
+*.log
+logs/
+
+# ---- Coverage / build ----
+.coverage
+htmlcov/
+coverage.xml
+dist/
+build/
+
+# ---- Whitelist: config + directory markers ----
+!.env.example
+!data/corpus/sources.yaml
+!data/corpus/.gitkeep
+!data/questions/.gitkeep
+!data/results/.gitkeep
+!data/human_labels/.gitkeep

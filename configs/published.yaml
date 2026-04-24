@@ -1,0 +1,36 @@
+# Frozen run configuration for the published eval.
+# Any change here invalidates reproducibility of the published numbers.
+
+version: 1
+
+questions_path: data/questions/questions.jsonl
+
+retrieval:
+  embedding_model: BAAI/bge-m3
+  chroma_path: data/vectorstore/chroma
+  top_k: 5
+
+subjects:
+  - provider: anthropic
+    model: claude-sonnet-4-6
+  - provider: openai
+    model: gpt-5.4
+  - provider: google
+    model: gemini-3.1-pro
+
+runs_per_question: 3
+temperature: 0.0
+random_seed: 20260423
+
+judge:
+  prompt_version: v1
+  judges_per_response: 2
+  cross_family_required: true
+
+budget:
+  hard_cap_usd: 100.0
+  warn_threshold_usd: 50.0
+  ledger_path: data/results/.budget_ledger.json
+
+output:
+  results_dir: data/results
