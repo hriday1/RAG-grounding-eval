@@ -42,6 +42,7 @@ class JudgeScore(BaseModel):
 class EvalResult(BaseModel):
     run_id: str                             # uuid for this eval invocation
     question_id: str
+    question_category: str | None = None
     subject_model: str
     subject_family: str
     run_index: int                          # 0..N-1 across repeated runs

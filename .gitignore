@@ -36,6 +36,7 @@ env/
 .ipynb_checkpoints/
 
 # ---- Tooling caches ----
+.claude/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
@@ -43,6 +44,7 @@ env/
 
 # ---- Data artifacts (regeneratable) ----
 data/corpus/*.pdf
+data/corpus/chunks*.jsonl
 data/corpus/cached/
 data/corpus/raw/
 data/vectorstore/
