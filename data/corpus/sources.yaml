@@ -1,50 +1,114 @@
 # Source PDFs for the rag-grounding-eval corpus.
 #
-# Each entry: company, fiscal_year, url, sha256 (filled after first download),
-# accessed_on (ISO date). URLs will be populated in Milestone 2 from the
-# official investor-relations pages of each listed company.
+# Each entry records the official source URL, SHA-256 checksum after download,
+# and the date the URL was accessed. The downloader writes local files under
+# data/corpus/raw/ using the normalized pattern {company-slug}-{fy}.pdf.
 #
-# Ten companies × two fiscal years (FY23, FY24) = 20 documents.
+# Ten companies x two fiscal years (FY23, FY24) = 20 documents.
 
 version: 1
 companies:
   - name: Reliance
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://www.ril.com/ar2022-23/RIL-IAR-2023.pdf"
+        sha256: "3b3c3eebecde6cb203cc6808de150c742f9ca19f54e9b0116d3c825fbfc50671"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://www.ril.com/sites/default/files/reports/RIL-Integrated-Annual-Report-2023-24.pdf"
+        sha256: "d8e3739d2e06f09b83a192e00cefda0113b5da778483e31018cb35429e72eafe"
+        accessed_on: "2026-05-15"
   - name: HDFC Bank
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2022-23/reports/integrated-annual-report-2022-23.pdf"
+        sha256: "01f2a64e2b3040cf2349a0e4c474ca903a3e6de2bed4c4af0ae1185a65857cb6"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2023-24/integrated-annual-report-2023-24.pdf"
+        sha256: "40f73920a8b153ecb04a826db8d916e904da9f99ba6dd1e054a9a2da60524793"
+        accessed_on: "2026-05-15"
   - name: Bharti Airtel
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://assets.airtel.in/teams/simplycms/ADTECH/docs/Integrated_Report_and_Annual_Financial_Statements.pdf"
+        sha256: "489fd6f7b8d3d027a241a33641081ef5113560a1934ef7202b21ad9cfe844262"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://assets.airtel.in/static-assets/cms/investor/docs/annual_results_2023_24/Integrated_Report_and_Financial_Statements.pdf"
+        sha256: "7b35fbd367b874cabdcc92c297d19bbf9ed071ab5991a2fee606e82b8cb681e2"
+        accessed_on: "2026-05-15"
   - name: Adani Ports
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://www.adaniports.com/-/media/Project/Ports/Investor/Investor-Downloads/Annual-Report/FY23.pdf"
+        sha256: "ced9f606f0f4218fd46f1999b1e31f4b072cf80b4e64d712a5fcea91fa895824"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://www.adaniports.com/-/media/Project/Ports/Investor/Investor-Downloads/Annual-Report/FY24.pdf"
+        sha256: "7f4ff812ea46d1d1c091e58f2161719285fee9ad39ea5e29c3b4beca13aea03f"
+        accessed_on: "2026-05-15"
   - name: ITC
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://itcportal.com/content/dam/itc-corporate/pdfs/report-and-accounts/ITC-Report-and-Accounts-2023.pdf"
+        sha256: "52179dfea5f497cbef502794221d8edb59c90306165140ec5f090c4e04069d53"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://itcportal.com/content/dam/itc-corporate/pdfs/report-and-accounts/ITC-Report-and-Accounts-2024.pdf"
+        sha256: "6d1431d3947772ef2cbef9121b897ad985d3870e355618f530c7584a7d7f0f66"
+        accessed_on: "2026-05-15"
   - name: Tata Motors
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://www.tatamotors.com/wp-content/uploads/2023/12/AnnualReport202223.pdf"
+        sha256: "1f5eadfffdb9b57c7f30456185ccd6fe8038d46d8ce131b2b7b5e87c2afc616d"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://static-assets.tatamotors.com/Production/www-tatamotors-com-NEW/wp-content/uploads/2024/05/tata-motor-IAR-2023-24.pdf"
+        sha256: "db02424e0ed1620452e32df320a540f923bf837193e5896757d27e27d24efd48"
+        accessed_on: "2026-05-15"
   - name: Ola Electric
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      # Ola's FY23/FY24 standalone financial-statement PDFs are image-only in
+      # this corpus run, so the extractable official DRHP/RHP filings are used
+      # for those fiscal-year disclosures. FY25 is the first annual report
+      # listed separately on Ola's annual-reports page.
+      - fy: FY23
+        url: "https://cdn.olaelectric.com/sites/evdp/pages/investor/Ola_Electric_Mobility_Limited_DRHP.pdf"
+        sha256: "61b8733a123fa1274d4854a34b65ceabab6ab4c2dd3106a20e677bdc80fa6c94"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://cdn.olaelectric.com/sites/evdp/pages/investor/ola_electric_mobility_limited_rhp_unsigned.pdf"
+        sha256: "eb4803cb9cf93b9da23a6de071f12391893a7999aa0a9cec03a8f3ca5287fd29"
+        accessed_on: "2026-05-15"
   - name: Zomato
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://b.zmtcdn.com/investor-relations/Zomato_Annual_Report_2022-23.pdf"
+        sha256: "d5b16162ef4726c6e12343a34d282ddc9f2dfe2a49ed4cda84c784aff0ec2e2c"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://b.zmtcdn.com/investor-relations/Zomato_Annual_Report_2023-24.pdf"
+        sha256: "dce81f2ae32ad9b8d3141b790eeeba49b45ff4bf8f107fabb3439069499440cc"
+        accessed_on: "2026-05-15"
   - name: Nykaa
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://images-static.naikaa.com/media/wysiwyg/2021/Investors-Relations/pdfs/Nykaa-AR-22-23_Web-ready_Spread_vf.pdf"
+        sha256: "db54e245394907e442229fb96095916fde4d7d9f165371e1d50e9c840205e7fc"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://images-static.naikaa.com/media/wysiwyg/2024/IR/Integrated-Report-2023-24.pdf"
+        sha256: "f67cc4d64ec7c6d052656f45c1928221f5e2c0a54f9a11caee60b1eb0fd8cec7"
+        accessed_on: "2026-05-15"
   - name: Paytm
     reports:
-      - { fy: FY23, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
-      - { fy: FY24, url: "TBD", sha256: "TBD", accessed_on: "TBD" }
+      - fy: FY23
+        url: "https://paytm.com/document/ir/annual-reports/Paytm_Annual_Report_2023.pdf"
+        sha256: "50b3784e2f8bb6d802347f03addca23ae57e861904b52f8f539e8157544c03e0"
+        accessed_on: "2026-05-15"
+      - fy: FY24
+        url: "https://paytm.com/document/ir/agm/fy/-24/Paytm_Annual_Report_2024.pdf"
+        sha256: "ba61dd0e01866ddc5a7877c71c420e1e0ca84c76951361f8d3948f06715896c0"
+        accessed_on: "2026-05-15"
